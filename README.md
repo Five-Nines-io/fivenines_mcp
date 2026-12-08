@@ -5,7 +5,7 @@ Connect your AI assistant to [Fivenines](https://fivenines.io) infrastructure mo
 This is a **remote MCP server**: nothing to install, nothing to self-host.
 
 - **Endpoint:** `https://fivenines.io/mcp` (Streamable HTTP)
-- **Authentication:** OAuth 2.0. On the consent screen you choose between read-only and read + act. Read-only API tokens are also available for clients that accept a bearer token.
+- **Authentication:** OAuth 2.0, scoped to your role. A client asks for read + act by default and can ask for read only; read-only API tokens are also available for clients that accept a bearer token. Every write tool is annotated as such, so Claude asks before each write.
 - **Data hosting:** EU (Germany)
 - **Docs:** https://fivenines.io/features/mcp-server
 
