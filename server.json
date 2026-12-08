@@ -3,11 +3,21 @@
   "name": "io.fivenines/mcp",
   "title": "Fivenines",
   "description": "Infrastructure monitoring: servers, uptime, cron, incidents. OAuth, read or read+act, EU-hosted.",
+  "websiteUrl": "https://fivenines.io/features/mcp-server",
+  "icons": [
+    {
+      "src": "https://fivenines.io/logo-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Five-Nines-io/fivenines_mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
