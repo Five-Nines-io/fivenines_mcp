@@ -35,7 +35,14 @@ You approve the connection once through OAuth. No token to copy.
 
 50 read-only tools cover metrics, servers, incidents, uptime monitors, cron jobs, TLS certificates, network devices, MQTT brokers, workflows, vulnerabilities, Docker images, dashboards, status pages, maintenance windows, services, notification channels and Proxmox, Ceph and MongoDB clusters.
 
-28 write tools (read + act connection only, within your role's permissions) create and update monitors and cron jobs, acknowledge, mute, resolve and comment on incidents, pause and resume workflows, and put hosts and devices in maintenance. No tool deletes data, and every write supports a dry run.
+28 write tools (read + act connection only, within your role's permissions) create and update monitors and cron jobs, acknowledge, mute, resolve and comment on incidents, pause and resume workflows, and put hosts and devices in maintenance. Every write supports a dry run.
+
+### What the write tools can send, publish or delete
+
+- **Send:** commenting on, resolving or publishing a public incident emails your status page subscribers; scheduling a maintenance window emails them too; activating an alert lets it notify its channels.
+- **Publish:** an incident, or an organization-wide announcement, can be shown on or hidden from your public status pages.
+- **Delete:** turning a collector off on an instance (`update_instance`) deletes that collector's stored records for the instance and resolves its open alerts, which notifies status page subscribers and PagerDuty. No other tool deletes data; a cancelled maintenance window is kept for history.
+- **Not possible:** no tool changes users, roles, tokens or access, and no tool makes payments.
 
 ## Example prompts
 
