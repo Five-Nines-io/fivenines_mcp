@@ -5,7 +5,7 @@ Connect your AI assistant to [Fivenines](https://fivenines.io) infrastructure mo
 This is a **remote MCP server**: nothing to install, nothing to self-host.
 
 - **Endpoint:** `https://fivenines.io/mcp` (Streamable HTTP)
-- **Authentication:** OAuth 2.0, read-only. An API key with write scope enables write tools.
+- **Authentication:** OAuth 2.0. On the consent screen you choose between read-only and read + act. Read-only API tokens are also available for clients that accept a bearer token.
 - **Data hosting:** EU (Germany)
 - **Docs:** https://fivenines.io/features/mcp-server
 
@@ -33,9 +33,9 @@ You approve the connection once through OAuth. No token to copy.
 
 ## What you can do
 
-47 read-only tools cover metrics, servers, incidents, uptime monitors, cron jobs, TLS certificates, network devices, MQTT brokers, workflows, vulnerabilities, container images, dashboards, status pages, maintenance windows and Proxmox/Ceph clusters.
+50 read-only tools cover metrics, servers, incidents, uptime monitors, cron jobs, TLS certificates, network devices, MQTT brokers, workflows, vulnerabilities, Docker images, dashboards, status pages, maintenance windows, services, notification channels and Proxmox, Ceph and MongoDB clusters.
 
-26 write tools (API key with write scope only) create and update monitors and cron jobs, acknowledge, mute, resolve and comment on incidents, and put hosts in maintenance. No tool deletes data.
+28 write tools (read + act connection only, within your role's permissions) create and update monitors and cron jobs, acknowledge, mute, resolve and comment on incidents, pause and resume workflows, and put hosts and devices in maintenance. No tool deletes data, and every write supports a dry run.
 
 ## Example prompts
 
